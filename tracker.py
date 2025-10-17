@@ -20,4 +20,4 @@ while True:
         order = json.loads(value)
         print(f"Received order: {order['quantity']} x {order['item']} from {order['user']}")
     except json.JSONDecodeError:
-        print(f"⚠️ Skipping non-JSON message: {value}")
+        print(f" Skipping non-JSON message: {value}")
